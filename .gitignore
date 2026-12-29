@@ -19,5 +19,3 @@ venv/
 # Database wél bijhouden (trenddata bewaard tussen runs)
 !.tmp/workshops.db
 
-# Wekelijkse inkoopprognose: ruwe data per run
-.tmp/inkoopprognose/
