@@ -1,0 +1,306 @@
+{
+ "run": "2026-W53",
+ "monday": "2026-12-28",
+ "created": "2026-12-29T15:42:27",
+ "trend": {
+  "Accessoires": {
+   "idx": 0.9061,
+   "f": 0.9531
+  },
+  "Barbecues": {
+   "idx": 0.9532,
+   "f": 0.9766
+  },
+  "Food": {
+   "idx": 0.9151,
+   "f": 0.9575
+  },
+  "Houtskool & brandstof": {
+   "idx": 0.8681,
+   "f": 0.934
+  },
+  "Workshops": {
+   "idx": 1.6812,
+   "f": 1.2
+  },
+  "(not set)": {
+   "idx": 1.0,
+   "f": 1.0
+  },
+  "Buitenkeuken & tafels": {
+   "idx": 1.8804,
+   "f": 1.2
+  },
+  "Overig": {
+   "idx": 1.0,
+   "f": 1.0
+  },
+  "Puntenshop": {
+   "idx": 1.0,
+   "f": 1.0
+  },
+  "Black Friday": {
+   "idx": 1.0,
+   "f": 1.0
+  }
+ },
+ "tot_idx": 0.987,
+ "overdue_payables": 200124,
+ "weeks": [
+  {
+   "monday": "2026-12-28",
+   "week": "2026-W53",
+   "omzet_prod": 190371,
+   "omzet_ovr": 26756,
+   "omzet_tot": 217126,
+   "kost_prod": 107019,
+   "ontv": {
+    "Openstaande inkoop (Monta)": 16376
+   },
+   "ontv_tot": 16376,
+   "bet_prog": 0,
+   "bet_ontv": 102777,
+   "bet_tot": 102777,
+   "bet_incl": 124361
+  },
+  {
+   "monday": "2027-01-04",
+   "week": "2027-W01",
+   "omzet_prod": 102999,
+   "omzet_ovr": 29149,
+   "omzet_tot": 132148,
+   "kost_prod": 58272,
+   "ontv": {
+    "Openstaande inkoop (Monta)": 2253,
+    "Aanvulling (prognose)": 15202,
+    "Pre-order": 10601
+   },
+   "ontv_tot": 28056,
+   "bet_prog": 0,
+   "bet_ontv": 71751,
+   "bet_tot": 71751,
+   "bet_incl": 86819
+  },
+  {
+   "monday": "2027-01-11",
+   "week": "2027-W02",
+   "omzet_prod": 117051,
+   "omzet_ovr": 30257,
+   "omzet_tot": 147307,
+   "kost_prod": 63479,
+   "ontv": {
+    "Pre-order": 40896,
+    "Aanvulling (prognose)": 65179,
+    "Aanvulling C (geaggregeerd)": 1644,
+    "Aanvulling bundelcomponenten": 3324,
+    "Openstaande inkoop (Monta)": 37077
+   },
+   "ontv_tot": 148119,
+   "bet_prog": 0,
+   "bet_ontv": 121797,
+   "bet_tot": 121797,
+   "bet_incl": 147374
+  },
+  {
+   "monday": "2027-01-18",
+   "week": "2027-W03",
+   "omzet_prod": 132279,
+   "omzet_ovr": 31805,
+   "omzet_tot": 164084,
+   "kost_prod": 74027,
+   "ontv": {
+    "Openstaande inkoop (Monta)": 5655,
+    "Aanvulling (prognose)": 19333,
+    "Aanvulling C (geaggregeerd)": 1891,
+    "Aanvulling bundelcomponenten": 5694,
+    "Pre-order": 11775
+   },
+   "ontv_tot": 44348,
+   "bet_prog": 0,
+   "bet_ontv": 44936,
+   "bet_tot": 44936,
+   "bet_incl": 51434
+  },
+  {
+   "monday": "2027-01-25",
+   "week": "2027-W04",
+   "omzet_prod": 227634,
+   "omzet_ovr": 36347,
+   "omzet_tot": 263981,
+   "kost_prod": 122107,
+   "ontv": {
+    "Aanvulling (prognose)": 16417,
+    "Aanvulling C (geaggregeerd)": 1873,
+    "Aanvulling bundelcomponenten": 7863,
+    "Openstaande inkoop (Monta)": 1751
+   },
+   "ontv_tot": 27904,
+   "bet_prog": 15472,
+   "bet_ontv": 22069,
+   "bet_tot": 37541,
+   "bet_incl": 40790
+  },
+  {
+   "monday": "2027-02-01",
+   "week": "2027-W05",
+   "omzet_prod": 132319,
+   "omzet_ovr": 30452,
+   "omzet_tot": 162772,
+   "kost_prod": 71088,
+   "ontv": {
+    "Openstaande inkoop (Monta)": 207,
+    "Aanvulling (prognose)": 14202,
+    "Aanvulling C (geaggregeerd)": 1873,
+    "Aanvulling bundelcomponenten": 7009
+   },
+   "ontv_tot": 23292,
+   "bet_prog": 27643,
+   "bet_ontv": 17795,
+   "bet_tot": 45438,
+   "bet_incl": 51243
+  },
+  {
+   "monday": "2027-02-08",
+   "week": "2027-W06",
+   "omzet_prod": 108866,
+   "omzet_ovr": 27018,
+   "omzet_tot": 135884,
+   "kost_prod": 60462,
+   "ontv": {
+    "Openstaande inkoop (Monta)": 36365,
+    "Pre-order": 45792,
+    "Aanvulling (prognose)": 23366,
+    "Aanvulling C (geaggregeerd)": 1688,
+    "Aanvulling bundelcomponenten": 7117
+   },
+   "ontv_tot": 114328,
+   "bet_prog": 123847,
+   "bet_ontv": 2791,
+   "bet_tot": 126637,
+   "bet_incl": 152645
+  },
+  {
+   "monday": "2027-02-15",
+   "week": "2027-W07",
+   "omzet_prod": 135917,
+   "omzet_ovr": 29093,
+   "omzet_tot": 165010,
+   "kost_prod": 77366,
+   "ontv": {
+    "Aanvulling (prognose)": 29748,
+    "Aanvulling C (geaggregeerd)": 1852,
+    "Aanvulling bundelcomponenten": 9741
+   },
+   "ontv_tot": 41341,
+   "bet_prog": 32456,
+   "bet_ontv": 5600,
+   "bet_tot": 38056,
+   "bet_incl": 44871
+  },
+  {
+   "monday": "2027-02-22",
+   "week": "2027-W08",
+   "omzet_prod": 203007,
+   "omzet_ovr": 31170,
+   "omzet_tot": 234177,
+   "kost_prod": 118563,
+   "ontv": {
+    "Pre-order": 5933,
+    "Aanvulling (prognose)": 26140,
+    "Aanvulling C (geaggregeerd)": 2140,
+    "Aanvulling bundelcomponenten": 13700
+   },
+   "ontv_tot": 47913,
+   "bet_prog": 27142,
+   "bet_ontv": 0,
+   "bet_tot": 27142,
+   "bet_incl": 32814
+  },
+  {
+   "monday": "2027-03-01",
+   "week": "2027-W09",
+   "omzet_prod": 221342,
+   "omzet_ovr": 43069,
+   "omzet_tot": 264410,
+   "kost_prod": 124874,
+   "ontv": {
+    "Openstaande inkoop (Monta)": 56965,
+    "Pre-order": 95042,
+    "Aanvulling (prognose)": 37111,
+    "Aanvulling C (geaggregeerd)": 2253,
+    "Aanvulling bundelcomponenten": 14435
+   },
+   "ontv_tot": 205806,
+   "bet_prog": 24014,
+   "bet_ontv": 0,
+   "bet_tot": 24014,
+   "bet_incl": 29057
+  },
+  {
+   "monday": "2027-03-08",
+   "week": "2027-W10",
+   "omzet_prod": 221689,
+   "omzet_ovr": 37405,
+   "omzet_tot": 259094,
+   "kost_prod": 122959,
+   "ontv": {
+    "Pre-order": 76808,
+    "Aanvulling (prognose)": 44399,
+    "Aanvulling C (geaggregeerd)": 2581,
+    "Aanvulling bundelcomponenten": 13139,
+    "Openstaande inkoop (Monta)": 7431
+   },
+   "ontv_tot": 144358,
+   "bet_prog": 116567,
+   "bet_ontv": 0,
+   "bet_tot": 116567,
+   "bet_incl": 135966
+  },
+  {
+   "monday": "2027-03-15",
+   "week": "2027-W11",
+   "omzet_prod": 275028,
+   "omzet_ovr": 27595,
+   "omzet_tot": 302623,
+   "kost_prod": 154940,
+   "ontv": {
+    "Openstaande inkoop (Monta)": 375,
+    "Aanvulling (prognose)": 46388,
+    "Aanvulling C (geaggregeerd)": 2661,
+    "Aanvulling bundelcomponenten": 12130,
+    "Pre-order": 76
+   },
+   "ontv_tot": 61631,
+   "bet_prog": 41308,
+   "bet_ontv": 0,
+   "bet_tot": 41308,
+   "bet_incl": 49958
+  },
+  {
+   "monday": "2027-03-22",
+   "week": "2027-W12",
+   "omzet_prod": 283384,
+   "omzet_ovr": 43587,
+   "omzet_tot": 326972,
+   "kost_prod": 166496,
+   "ontv": {
+    "Pre-order": 899,
+    "Aanvulling (prognose)": 48405,
+    "Aanvulling C (geaggregeerd)": 3027,
+    "Aanvulling bundelcomponenten": 15619
+   },
+   "ontv_tot": 67950,
+   "bet_prog": 42029,
+   "bet_ontv": 0,
+   "bet_tot": 42029,
+   "bet_incl": 50845
+  }
+ ],
+ "warn": [],
+ "last_week": {
+  "monday": "2026-12-21",
+  "omzet": 317079,
+  "kost": 139883,
+  "ontv_monta": 30940
+ }
+}
